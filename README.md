@@ -88,6 +88,21 @@ I'm a **Full Stack Developer** passionate about building scalable web applicatio
 </p>
 
 ---
+# 🔥 GitHub Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=AlexFedchin&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+# 📈 Activity Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlexFedchin&theme=tokyo-night&hide_border=true"/>
+</p>
+
+---
 
 # 🌱 Currently Learning
 
