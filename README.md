@@ -76,18 +76,6 @@ I'm a **Full Stack Developer** passionate about building scalable web applicatio
 </p>
 
 ---
-
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AlexFedchin&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexFedchin&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
 # 🔥 GitHub Streak
 
 <p align="center">
